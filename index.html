@@ -1,29 +1,29 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-default-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio de Eduardo Rodrigues Ferreira. Projetos de desenvolvimento web, dados e automação e experiência profissional na ADVTEC." />
+  <meta name="description" content="Portfólio de Eduardo Rodrigues Ferreira. Desenvolvimento web, dados e automação. Tecnologias, experiência profissional e contato." />
   <meta name="author" content="Eduardo Rodrigues Ferreira" />
   <meta property="og:title" content="Eduardo Rodrigues | Portfólio" />
-  <meta property="og:description" content="Desenvolvimento web, dados e automação. Conheça meus projetos e minha trajetória profissional." />
+  <meta property="og:description" content="Desenvolvimento web, dados e automação. Conheça minha trajetória profissional e as tecnologias com que trabalho." />
   <meta property="og:type" content="website" />
   <title>Eduardo Rodrigues | Portfólio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;750;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="portfolio.css" />
-  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio.css?v=2" />
+  <script src="script.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Eduardo Rodrigues, início">ER<span aria-hidden="true">.</span></a>
+      <a class="brand" href="#top" aria-label="Eduardo Rodrigues, início"><span class="brand-mark" aria-hidden="true">ER</span><span class="brand-name" aria-hidden="true">Eduardo Rodrigues</span></a>
       <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#tecnologias">Tecnologias</a>
         <a href="#experiencia">Experiência</a>
-        <a href="#projetos">Projetos</a>
         <a href="#contato">Contato</a>
       </nav>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
@@ -35,11 +35,10 @@
   <main id="conteudo">
     <section class="hero container" id="sobre" aria-labelledby="titulo">
       <div class="hero-copy">
-        <p class="intro">Olá, eu sou</p>
         <h1 id="titulo">Eduardo<br />Rodrigues<span>.</span></h1>
-        <p class="hero-description">Desenvolvo sites, sistemas e automações.</p>
+        <p class="hero-description">Desenvolvimento web, dados e automação.</p>
 
-        <div class="technology-stack">
+        <div class="technology-stack" id="tecnologias">
           <h2>Tecnologias</h2>
           <ul>
             <li>JavaScript</li>
@@ -52,90 +51,55 @@
         </div>
 
         <div class="hero-actions">
-          <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↘</span></a>
+          <a class="button button-primary" href="#experiencia">Minha trajetória <span aria-hidden="true">↓</span></a>
           <a class="text-link" href="#contato">Fale comigo</a>
         </div>
       </div>
 
-      <div class="portrait">
+      <figure class="portrait">
+        <div class="portrait-orbit" aria-hidden="true"></div>
         <img src="img/foto.jpeg" width="1706" height="2560" alt="Eduardo Rodrigues Ferreira" fetchpriority="high" />
-      </div>
+      </figure>
     </section>
 
-    <section class="container section" id="experiencia" aria-labelledby="experiencia-titulo">
-      <h2 id="experiencia-titulo">Experiência</h2>
-      <ol class="experience-list">
-        <li class="experience-row experience-current">
-          <h3>ADVTEC</h3>
-          <span class="current-label">Empresa atual</span>
-        </li>
-        <li class="experience-row">
-          <h3>ACFS Consultores</h3>
-          <p>Analista de dados e desenvolvedor full stack</p>
-        </li>
-        <li class="experience-row">
-          <h3>Açovisa</h3>
-          <p>Analista de dados</p>
-          <span class="experience-date"><time datetime="2024-07">jul. 2024</time> a <time datetime="2025-03">mar. 2025</time></span>
-        </li>
-        <li class="experience-row">
-          <h3>WFLOW INVEST</h3>
-          <p>Programador júnior</p>
-          <span class="experience-date"><time datetime="2023-07">jul. 2023</time> a <time datetime="2024-07">jul. 2024</time></span>
-        </li>
-        <li class="experience-row">
-          <h3>Fortuna PABX em Nuvem</h3>
-          <p>Técnico de suporte em TI</p>
-          <span class="experience-date"><time datetime="2023-05">mai. 2023</time> a <time datetime="2023-07">jul. 2023</time></span>
-        </li>
-      </ol>
-    </section>
-
-    <section class="container section" id="projetos" aria-labelledby="projetos-titulo">
-      <h2 id="projetos-titulo">Projetos demonstrativos</h2>
-      <div class="project-filters" role="group" aria-label="Filtrar projetos">
-        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Todos</button>
-        <button class="filter-btn" type="button" data-filter="landing" aria-pressed="false">Landing pages</button>
-        <button class="filter-btn" type="button" data-filter="dashboard" aria-pressed="false">Dashboards</button>
-        <button class="filter-btn" type="button" data-filter="sistema" aria-pressed="false">Sistemas</button>
-        <button class="filter-btn" type="button" data-filter="api" aria-pressed="false">APIs</button>
+    <section class="experience section" id="experiencia" aria-labelledby="experiencia-titulo">
+      <div class="container">
+        <h2 id="experiencia-titulo">Trajetória profissional<span>.</span></h2>
+        <ol class="experience-list" role="list">
+          <li class="experience-current">
+            <span class="current-label">Empresa atual</span>
+            <h3>ADVTEC</h3>
+          </li>
+          <li class="experience-row">
+            <h3>ACFS Consultores</h3>
+            <p>Analista de dados e desenvolvedor full stack</p>
+          </li>
+          <li class="experience-row">
+            <h3>Açovisa</h3>
+            <p>Analista de dados</p>
+            <span class="experience-date"><time datetime="2024-07">jul. 2024</time> a <time datetime="2025-03">mar. 2025</time></span>
+          </li>
+          <li class="experience-row">
+            <h3>WFLOW INVEST</h3>
+            <p>Programador júnior</p>
+            <span class="experience-date"><time datetime="2023-07">jul. 2023</time> a <time datetime="2024-07">jul. 2024</time></span>
+          </li>
+          <li class="experience-row">
+            <h3>Fortuna PABX em Nuvem</h3>
+            <p>Técnico de suporte em TI</p>
+            <span class="experience-date"><time datetime="2023-05">mai. 2023</time> a <time datetime="2023-07">jul. 2023</time></span>
+          </li>
+        </ol>
       </div>
-      <ul class="project-list">
-        <li class="project-card" data-category="landing">
-          <a href="projetos/clinic-landing.html">Landing page para clínica <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="landing">
-          <a href="projetos/service-landing.html">Landing page para consultoria <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="dashboard">
-          <a href="projetos/financial-dashboard.html">Dashboard financeiro <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="dashboard">
-          <a href="projetos/sales-dashboard.html">Dashboard comercial <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="sistema">
-          <a href="projetos/admin-system.html">Sistema administrativo <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="sistema">
-          <a href="projetos/proposals-contracts.html">Propostas e contratos <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="sistema">
-          <a href="projetos/service-crm.html">CRM de atendimento <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project-card" data-category="api">
-          <a href="projetos/api-integrations.html">API e integrações <span aria-hidden="true">↗</span></a>
-        </li>
-      </ul>
     </section>
 
     <section class="container section contact" id="contato" aria-labelledby="contato-titulo">
-      <h2 id="contato-titulo">Contato</h2>
-      <div class="contact-links">
-        <a class="button button-primary" href="https://wa.me/5511993862231" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto.">WhatsApp <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="mailto:eduardorodriguesferreira1240@gmail.com">E-mail</a>
-      </div>
-
-      <div id="servicos">
+      <h2 id="contato-titulo">Vamos conversar<span>?</span></h2>
+      <div class="contact-actions" id="servicos">
+        <div class="contact-links">
+          <a class="button button-primary" href="https://wa.me/5511993862231" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto.">WhatsApp</a>
+          <a class="text-link" href="mailto:eduardorodriguesferreira1240@gmail.com">E-mail</a>
+        </div>
         <details class="quote" id="orcamento">
           <summary>Solicitar orçamento</summary>
           <form id="quoteForm">
@@ -152,7 +116,7 @@
                 <label><input type="checkbox" name="budgetService" value="Outro" /> Outro</label>
               </div>
             </fieldset>
-            <button class="button button-primary" type="submit">Enviar pelo WhatsApp <span aria-hidden="true">↗</span></button>
+            <button class="button button-primary" type="submit">Enviar pelo WhatsApp</button>
           </form>
         </details>
       </div>

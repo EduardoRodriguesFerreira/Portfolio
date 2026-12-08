@@ -16,6 +16,7 @@ function buildWhatsAppUrl(message) {
 function getInitialTheme() {
   const savedTheme = localStorage.getItem("portfolio-theme");
   if (savedTheme === "light" || savedTheme === "dark") return savedTheme;
+  if (root.dataset.defaultTheme === "light") return "light";
   return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
 }
 
@@ -95,25 +96,6 @@ function setupWhatsAppLinks() {
     link.setAttribute("href", buildWhatsAppUrl(`Olá, vi o projeto ${project} no seu portfólio e gostaria de algo parecido.`));
     link.setAttribute("target", "_blank");
     link.setAttribute("rel", "noreferrer");
-  });
-}
-
-function setupProjectFilters() {
-  const filterButtons = document.querySelectorAll(".filter-btn");
-  const projectCards = document.querySelectorAll(".project-card");
-  filterButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      filterButtons.forEach((item) => {
-        const isSelected = item === button;
-        item.classList.toggle("active", isSelected);
-        item.setAttribute("aria-pressed", String(isSelected));
-      });
-      const selectedFilter = button.dataset.filter;
-      projectCards.forEach((card) => {
-        const categories = card.dataset.category || "";
-        card.hidden = !(selectedFilter === "all" || categories.includes(selectedFilter));
-      });
-    });
   });
 }
 
@@ -518,7 +500,6 @@ function statusClass(status) {
 setupTheme();
 setupMenu();
 setupReveal();
-setupProjectFilters();
 setupWhatsAppLinks();
 setupQuoteForm();
 setupFunctionalApps();
