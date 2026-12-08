@@ -4,7 +4,6 @@ const root = document.documentElement;
 const themeToggle = document.getElementById("themeToggle");
 const navToggle = document.getElementById("navToggle");
 const navMenu = document.getElementById("navMenu");
-const quoteForm = document.getElementById("quoteForm");
 
 const formatCurrency = (value) =>
   new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 }).format(value);
@@ -96,16 +95,6 @@ function setupWhatsAppLinks() {
     link.setAttribute("href", buildWhatsAppUrl(`Olá, vi o projeto ${project} no seu portfólio e gostaria de algo parecido.`));
     link.setAttribute("target", "_blank");
     link.setAttribute("rel", "noreferrer");
-  });
-}
-
-function setupQuoteForm() {
-  quoteForm?.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const selectedServices = Array.from(quoteForm.querySelectorAll('input[name="budgetService"]:checked')).map((input) => input.value);
-    const servicesText = selectedServices.length ? selectedServices.join(", ") : "ainda não defini exatamente o serviço";
-    const message = `Olá, vi seu portfólio e tenho interesse nos seguintes serviços: ${servicesText}. Gostaria de conversar sobre um orçamento.`;
-    window.open(buildWhatsAppUrl(message), "_blank", "noopener,noreferrer");
   });
 }
 
@@ -501,5 +490,4 @@ setupTheme();
 setupMenu();
 setupReveal();
 setupWhatsAppLinks();
-setupQuoteForm();
 setupFunctionalApps();

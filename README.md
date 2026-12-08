@@ -24,7 +24,7 @@ Portfólio estático profissional para divulgação de serviços freelancer em d
 ## Personalização rápida
 
 - Número do WhatsApp: altere a constante `WHATSAPP_NUMBER` em `script.js`.
-- Foto: substitua `img/foto.jpeg`.
+- Foto da abertura: substitua `img/foto-portfolio.webp`.
 - Currículo: substitua `Curriculo_Eduardo_Rodrigues.pdf`.
 
 ## Como abrir

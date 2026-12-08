@@ -12,10 +12,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="portfolio.css?v=2" />
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=3" />
+  <script src="script.js?v=3" defer></script>
 </head>
 <body id="top">
+  <div class="site-intro" aria-hidden="true"><span>ER<b>.</b></span></div>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="site-header">
@@ -58,7 +59,7 @@
 
       <figure class="portrait">
         <div class="portrait-orbit" aria-hidden="true"></div>
-        <img src="img/foto.jpeg" width="1706" height="2560" alt="Eduardo Rodrigues Ferreira" fetchpriority="high" />
+        <img src="img/foto-portfolio.webp" width="800" height="1200" alt="Eduardo Rodrigues Ferreira" fetchpriority="high" />
       </figure>
     </section>
 
@@ -68,11 +69,15 @@
         <ol class="experience-list" role="list">
           <li class="experience-current">
             <span class="current-label">Empresa atual</span>
-            <h3>ADVTEC</h3>
+            <div>
+              <h3>ADVTEC</h3>
+              <p>Analista de sistema · Desde <time datetime="2026-09">set. 2026</time></p>
+            </div>
           </li>
           <li class="experience-row">
             <h3>ACFS Consultores</h3>
             <p>Analista de dados e desenvolvedor full stack</p>
+            <span class="experience-date"><time datetime="2025-08">ago. 2025</time> a <time datetime="2026-09">set. 2026</time></span>
           </li>
           <li class="experience-row">
             <h3>Açovisa</h3>
@@ -95,30 +100,9 @@
 
     <section class="container section contact" id="contato" aria-labelledby="contato-titulo">
       <h2 id="contato-titulo">Vamos conversar<span>?</span></h2>
-      <div class="contact-actions" id="servicos">
-        <div class="contact-links">
-          <a class="button button-primary" href="https://wa.me/5511993862231" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto.">WhatsApp</a>
-          <a class="text-link" href="mailto:eduardorodriguesferreira1240@gmail.com">E-mail</a>
-        </div>
-        <details class="quote" id="orcamento">
-          <summary>Solicitar orçamento</summary>
-          <form id="quoteForm">
-            <fieldset>
-              <legend>Selecione os serviços de interesse</legend>
-              <div class="service-options">
-                <label><input type="checkbox" name="budgetService" value="Site institucional" /> Site institucional</label>
-                <label><input type="checkbox" name="budgetService" value="Landing page" /> Landing page</label>
-                <label><input type="checkbox" name="budgetService" value="Sistema administrativo" /> Sistema administrativo</label>
-                <label><input type="checkbox" name="budgetService" value="Dashboard" /> Dashboard</label>
-                <label><input type="checkbox" name="budgetService" value="Automação" /> Automação</label>
-                <label><input type="checkbox" name="budgetService" value="API" /> API</label>
-                <label><input type="checkbox" name="budgetService" value="Manutenção de sistema" /> Manutenção de sistema</label>
-                <label><input type="checkbox" name="budgetService" value="Outro" /> Outro</label>
-              </div>
-            </fieldset>
-            <button class="button button-primary" type="submit">Enviar pelo WhatsApp</button>
-          </form>
-        </details>
+      <div class="contact-links">
+        <a class="button button-primary" href="https://wa.me/5511993862231" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar.">WhatsApp</a>
+        <a class="text-link" href="mailto:eduardorodriguesferreira1240@gmail.com">E-mail</a>
       </div>
     </section>
   </main>
