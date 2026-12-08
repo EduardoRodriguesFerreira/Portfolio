@@ -1,270 +1,171 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio freelancer de Eduardo Rodrigues Ferreira. Desenvolvimento de sites, landing pages, sistemas administrativos, dashboards, automações, APIs e análise de dados." />
+  <meta name="description" content="Portfólio de Eduardo Rodrigues Ferreira. Projetos de desenvolvimento web, dados e automação e experiência profissional na ADVTEC." />
   <meta name="author" content="Eduardo Rodrigues Ferreira" />
-  <meta property="og:title" content="Eduardo Rodrigues | Desenvolvimento Web, Dados e Automação" />
-  <meta property="og:description" content="Soluções digitais para empresas que querem vender mais, organizar processos e tomar decisões com dados." />
+  <meta property="og:title" content="Eduardo Rodrigues | Portfólio" />
+  <meta property="og:description" content="Desenvolvimento web, dados e automação. Conheça meus projetos e minha trajetória profissional." />
   <meta property="og:type" content="website" />
-  <title>Eduardo Rodrigues | Freelancer Web, Dados e Automação</title>
+  <title>Eduardo Rodrigues | Portfólio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;750;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio.css" />
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <header class="site-header" id="top">
-    <nav class="navbar container" aria-label="Navegação principal">
-      <a class="brand" href="#top" aria-label="Ir para o início">
-        <span class="brand__mark">ER</span>
-        <span><b>Eduardo Rodrigues</b><small>Web, dados e automação</small></span>
-      </a>
-      <button class="icon-button nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu"><i class="fa-solid fa-bars"></i></button>
-      <div class="nav-menu" id="navMenu">
-        <a href="#sobre">Sobre</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#projetos">Projetos</a>
+<body id="top">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Eduardo Rodrigues, início">ER<span aria-hidden="true">.</span></a>
+      <nav class="main-nav" aria-label="Navegação principal">
         <a href="#experiencia">Experiência</a>
-        <a href="#orcamento">Orçamento</a>
-      </div>
-      <div class="nav-actions">
-        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema"><i class="fa-solid fa-sun"></i></button>
-        <a class="btn btn--primary btn--sm" href="#" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto."><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-      </div>
-    </nav>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
+        <i aria-hidden="true"></i>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero section">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="container hero__grid">
-        <div class="hero__content reveal">
-          <span class="eyebrow"><i class="fa-solid fa-code"></i> Desenvolvimento web, dados e automação</span>
-          <div class="hero-profile" aria-label="Foto e apresentação de Eduardo Rodrigues">
-            <img src="img/foto.jpeg" alt="Foto de Eduardo Rodrigues Ferreira" />
-            <div>
-              <strong>Eduardo Rodrigues</strong>
-              <small>Desenvolvedor freelancer</small>
-            </div>
-          </div>
-          <h1>Eu crio sites, sistemas e automações para negócios.</h1>
-          <p class="hero__lead">Desenvolvo soluções digitais bonitas, funcionais e pensadas para resolver problemas reais.</p>
-          <div class="hero__cta">
-            <a class="btn btn--primary btn--lg" href="#projetos"><i class="fa-solid fa-layer-group"></i> Ver projetos</a>
-            <a class="btn btn--outline btn--lg" href="#" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto."><i class="fa-brands fa-whatsapp"></i> Solicitar orçamento no WhatsApp</a>
-          </div>
-          <div class="hero__signals" aria-label="Resumo de atuação">
-            <span><strong>Web</strong> Sites, páginas e sistemas</span>
-            <span><strong>Dados</strong> Dashboards e relatórios</span>
-            <span><strong>Automação</strong> Python, Excel e APIs</span>
-          </div>
+  <main id="conteudo">
+    <section class="hero container" id="sobre" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="intro">Olá, eu sou</p>
+        <h1 id="titulo">Eduardo<br />Rodrigues<span>.</span></h1>
+        <p class="hero-description">Desenvolvo sites, sistemas e automações.</p>
+
+        <div class="technology-stack">
+          <h2>Tecnologias</h2>
+          <ul>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Next.js</li>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Power BI</li>
+          </ul>
         </div>
 
-        <div class="hero-lab reveal" aria-label="Mockup de soluções digitais">
-          <div class="lab-window">
-            <div class="lab-window__top"><span></span><span></span><span></span><b>meu-curriculo.dev</b></div>
-            <div class="lab-window__body">
-              <aside class="lab-sidebar">
-                <div class="mini-profile">
-                  <img src="img/foto.jpeg" alt="Foto de Eduardo Rodrigues Ferreira" />
-                  <div><strong>Eduardo</strong><small>Freelancer tech</small></div>
-                </div>
-                <span class="active"><i class="fa-solid fa-briefcase"></i> Experiência</span>
-                <span><i class="fa-solid fa-code"></i> Web</span>
-                <span><i class="fa-solid fa-database"></i> Dados</span>
-                <span><i class="fa-solid fa-robot"></i> Automações</span>
-              </aside>
-              <section class="lab-main">
-                <div class="lab-resume" aria-label="Experiência profissional em resumo">
-                  <div class="lab-resume__head">
-                    <small>experiência</small>
-                    <strong>Meu currículo em resumo</strong>
-                    <p>Uma visão rápida da minha trajetória com web, dados, automação e suporte.</p>
-                  </div>
-
-                  <div class="lab-resume__timeline">
-                    <article class="lab-resume-item">
-                      <time>ago 2025 - atual</time>
-                      <h3>Analista de Dados / Full Stack</h3>
-                      <strong>ACFS Consultores</strong>
-                      <ul>
-                        <li>Soluções web e rotinas de dados.</li>
-                        <li>Domínio, DNS, hospedagem e publicação.</li>
-                      </ul>
-                    </article>
-                    <article class="lab-resume-item">
-                      <time>jul 2024 - mar 2025</time>
-                      <h3>Analista de Dados</h3>
-                      <strong>Açovisa</strong>
-                      <ul>
-                        <li>SQL, Power BI, Python, M, DAX e Data Factory.</li>
-                        <li>Dashboards, relatórios e migração em C#.</li>
-                      </ul>
-                    </article>
-                    <article class="lab-resume-item">
-                      <time>jul 2023 - jul 2024</time>
-                      <h3>Programador Júnior</h3>
-                      <strong>WFLOW INVEST</strong>
-                      <ul>
-                        <li>Automações com Python e Power Automate.</li>
-                        <li>Apoio ao Power BI.</li>
-                      </ul>
-                    </article>
-                    <article class="lab-resume-item">
-                      <time>mai 2023 - jul 2023</time>
-                      <h3>Técnico de Suporte em TI</h3>
-                      <strong>Fortuna PABX em nuvem</strong>
-                      <ul>
-                        <li>Integração com CRM.</li>
-                        <li>Treinamento e suporte a clientes.</li>
-                      </ul>
-                    </article>
-                  </div>
-                </div>
-              </section>
-            </div>
-          </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contato">Fale comigo</a>
         </div>
+      </div>
+
+      <div class="portrait">
+        <img src="img/foto.jpeg" width="1706" height="2560" alt="Eduardo Rodrigues Ferreira" fetchpriority="high" />
       </div>
     </section>
 
-    <section class="trust-strip section--compact" aria-label="Experiências e tecnologias">
-      <div class="container trust-strip__inner">
-        <span>Vivência prática em contextos de</span>
-        <b>ACFS Consultores</b>
-        <b>Açovisa</b>
-        <b>WFLOW INVEST</b>
-        <b>Fortuna PABX em Nuvem</b>
-      </div>
+    <section class="container section" id="experiencia" aria-labelledby="experiencia-titulo">
+      <h2 id="experiencia-titulo">Experiência</h2>
+      <ol class="experience-list">
+        <li class="experience-row experience-current">
+          <h3>ADVTEC</h3>
+          <span class="current-label">Empresa atual</span>
+        </li>
+        <li class="experience-row">
+          <h3>ACFS Consultores</h3>
+          <p>Analista de dados e desenvolvedor full stack</p>
+        </li>
+        <li class="experience-row">
+          <h3>Açovisa</h3>
+          <p>Analista de dados</p>
+          <span class="experience-date"><time datetime="2024-07">jul. 2024</time> a <time datetime="2025-03">mar. 2025</time></span>
+        </li>
+        <li class="experience-row">
+          <h3>WFLOW INVEST</h3>
+          <p>Programador júnior</p>
+          <span class="experience-date"><time datetime="2023-07">jul. 2023</time> a <time datetime="2024-07">jul. 2024</time></span>
+        </li>
+        <li class="experience-row">
+          <h3>Fortuna PABX em Nuvem</h3>
+          <p>Técnico de suporte em TI</p>
+          <span class="experience-date"><time datetime="2023-05">mai. 2023</time> a <time datetime="2023-07">jul. 2023</time></span>
+        </li>
+      </ol>
     </section>
 
-    <section class="section" id="sobre">
-      <div class="container about-grid">
-        <div class="section-heading reveal">
-          <span class="eyebrow"><i class="fa-solid fa-user-gear"></i> Sobre mim</span>
-          <h2>Estou estruturando minha atuação como freelancer com base em experiência prática de tecnologia.</h2>
-        </div>
-        <div class="about-card reveal">
-          <p>Sou desenvolvedor com experiência prática em tecnologia, automação de processos, análise de dados e criação de soluções digitais. Ao longo da minha trajetória, tive contato com ferramentas como Python, SQL, Power BI, Power Automate, APIs, desenvolvimento web e sistemas administrativos.</p>
-          <p>Hoje, estou direcionando essa bagagem para projetos freelancer, ajudando empresas a terem presença digital, processos mais organizados e melhores indicadores para tomada de decisão.</p>
-          <p>Meu foco é desenvolver projetos que resolvam problemas reais: vender melhor, organizar processos, automatizar tarefas e transformar dados em decisões.</p>
-          <div class="about-tags"><span>Desenvolvimento web</span><span>Dashboards</span><span>Automações</span><span>APIs</span><span>Sistemas internos</span><span>Análise de dados</span></div>
-        </div>
+    <section class="container section" id="projetos" aria-labelledby="projetos-titulo">
+      <h2 id="projetos-titulo">Projetos demonstrativos</h2>
+      <div class="project-filters" role="group" aria-label="Filtrar projetos">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="filter-btn" type="button" data-filter="landing" aria-pressed="false">Landing pages</button>
+        <button class="filter-btn" type="button" data-filter="dashboard" aria-pressed="false">Dashboards</button>
+        <button class="filter-btn" type="button" data-filter="sistema" aria-pressed="false">Sistemas</button>
+        <button class="filter-btn" type="button" data-filter="api" aria-pressed="false">APIs</button>
       </div>
+      <ul class="project-list">
+        <li class="project-card" data-category="landing">
+          <a href="projetos/clinic-landing.html">Landing page para clínica <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="landing">
+          <a href="projetos/service-landing.html">Landing page para consultoria <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="dashboard">
+          <a href="projetos/financial-dashboard.html">Dashboard financeiro <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="dashboard">
+          <a href="projetos/sales-dashboard.html">Dashboard comercial <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="sistema">
+          <a href="projetos/admin-system.html">Sistema administrativo <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="sistema">
+          <a href="projetos/proposals-contracts.html">Propostas e contratos <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="sistema">
+          <a href="projetos/service-crm.html">CRM de atendimento <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="project-card" data-category="api">
+          <a href="projetos/api-integrations.html">API e integrações <span aria-hidden="true">↗</span></a>
+        </li>
+      </ul>
     </section>
 
-    <section class="section section--surface" id="servicos">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow"><i class="fa-solid fa-briefcase"></i> Serviços freelancer</span>
-          <h2>Soluções práticas para presença digital, gestão, automação e dados.</h2>
-          <p>Trabalho com soluções práticas, desde uma landing page para captar clientes até sistemas administrativos e dashboards para gestão.</p>
-        </div>
-        <div class="services-grid">
-          <article class="service-card reveal"><i class="fa-solid fa-building"></i><h3>Sites institucionais</h3><p>Sites profissionais para apresentar empresa, serviços, diferenciais, canais de contato e gerar mais confiança.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SEO básico</span></div><a class="card-link" href="#" data-service-name="Sites institucionais">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-bullseye"></i><h3>Landing pages</h3><p>Páginas focadas em conversão para campanhas, serviços, profissionais, clínicas, escritórios e negócios locais.</p><div class="tech-list"><span>Copy</span><span>Responsivo</span><span>WhatsApp</span><span>Formulários</span></div><a class="card-link" href="#" data-service-name="Landing pages">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-table-columns"></i><h3>Sistemas administrativos</h3><p>Painéis para organizar clientes, propostas, contratos, tarefas, status, relatórios e rotinas internas.</p><div class="tech-list"><span>Cadastros</span><span>Filtros</span><span>Login</span><span>Relatórios</span></div><a class="card-link" href="#" data-service-name="Sistemas administrativos">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-chart-pie"></i><h3>Dashboards e análise de dados</h3><p>Indicadores para acompanhar vendas, financeiro, operação, metas, clientes ativos e produtividade.</p><div class="tech-list"><span>Power BI</span><span>SQL</span><span>Excel</span><span>DAX</span></div><a class="card-link" href="#" data-service-name="Dashboards e análise de dados">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-gears"></i><h3>Automações com Python, Excel e Power Automate</h3><p>Automação de tarefas repetitivas, geração de relatórios, tratamento de planilhas e fluxos administrativos.</p><div class="tech-list"><span>Python</span><span>Excel</span><span>Power Automate</span><span>PDF</span></div><a class="card-link" href="#" data-service-name="Automações com Python, Excel e Power Automate">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-plug-circle-bolt"></i><h3>APIs e integrações</h3><p>Conexão entre sistemas, bancos de dados, dashboards, formulários, CRMs e ferramentas internas.</p><div class="tech-list"><span>REST</span><span>FastAPI</span><span>SQL</span><span>JSON</span></div><a class="card-link" href="#" data-service-name="APIs e integrações">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-file-export"></i><h3>Relatórios em PDF, Excel ou Power BI</h3><p>Relatórios visuais e recorrentes para acompanhar resultados, reduzir controles manuais e apoiar decisões.</p><div class="tech-list"><span>PDF</span><span>Excel</span><span>Power BI</span><span>Automação</span></div><a class="card-link" href="#" data-service-name="Relatórios em PDF, Excel ou Power BI">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-          <article class="service-card reveal"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Manutenção e melhoria de sistemas existentes</h3><p>Ajustes de layout, correções, melhorias de performance, novas telas e organização de sistemas já publicados.</p><div class="tech-list"><span>UI</span><span>Correções</span><span>Performance</span><span>Novas telas</span></div><a class="card-link" href="#" data-service-name="Manutenção e melhoria de sistemas existentes">Quero esse serviço <i class="fa-solid fa-arrow-right"></i></a></article>
-        </div>
+    <section class="container section contact" id="contato" aria-labelledby="contato-titulo">
+      <h2 id="contato-titulo">Contato</h2>
+      <div class="contact-links">
+        <a class="button button-primary" href="https://wa.me/5511993862231" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto.">WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="mailto:eduardorodriguesferreira1240@gmail.com">E-mail</a>
       </div>
-    </section>
 
-    <section class="section" id="projetos">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow"><i class="fa-solid fa-layer-group"></i> Projetos demonstrativos</span>
-          <h2>Soluções fictícias com aparência real, criadas para mostrar o que posso construir.</h2>
-          <p>Não apresento esses projetos como clientes reais. São projetos de portfólio baseados em problemas reais de mercado, com telas completas, dados fictícios, visual profissional e botões para orçamento.</p>
-        </div>
-        <div class="project-filters reveal" aria-label="Filtros de projetos">
-          <button class="filter-btn active" type="button" data-filter="all">Todos</button>
-          <button class="filter-btn" type="button" data-filter="landing">Landing pages</button>
-          <button class="filter-btn" type="button" data-filter="dashboard">Dashboards</button>
-          <button class="filter-btn" type="button" data-filter="sistema">Sistemas</button>
-          <button class="filter-btn" type="button" data-filter="api">APIs</button>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card reveal" data-category="landing"><div class="project-card__visual visual-lead"><i class="fa-solid fa-stethoscope"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>Landing Page Clínica</h3><p>Página completa para clínica ou consultório, com hero, serviços, benefícios, FAQ, formulário de agendamento e WhatsApp.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WhatsApp</span></div><div class="project-actions"><a href="projetos/clinic-landing.html">Ver projeto</a><a href="#" data-project-name="Landing Page Clínica">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="landing"><div class="project-card__visual visual-crm"><i class="fa-solid fa-briefcase"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>Landing Page Consultoria</h3><p>Página comercial para escritório, consultoria ou prestador de serviço, com processo, áreas de atuação e formulário.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>CTA</span><span>Responsivo</span></div><div class="project-actions"><a href="projetos/service-landing.html">Ver projeto</a><a href="#" data-project-name="Landing Page Consultoria">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="dashboard"><div class="project-card__visual visual-sales"><i class="fa-solid fa-chart-pie"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>Dashboard Financeiro</h3><p>Painel SaaS com faturamento, despesas, lucro, margem, filtros por período, gráficos e tabela de lançamentos.</p><div class="tech-list"><span>KPIs</span><span>Filtros</span><span>Tabela</span><span>JavaScript</span></div><div class="project-actions"><a href="projetos/financial-dashboard.html">Ver projeto</a><a href="#" data-project-name="Dashboard Financeiro">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="dashboard"><div class="project-card__visual visual-report"><i class="fa-solid fa-chart-line"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>Dashboard Comercial</h3><p>Dashboard com leads, conversão, vendas, ticket médio, ranking de canais, oportunidades e filtros.</p><div class="tech-list"><span>Funil</span><span>CRM</span><span>Gráficos</span><span>KPIs</span></div><div class="project-actions"><a href="projetos/sales-dashboard.html">Ver projeto</a><a href="#" data-project-name="Dashboard Comercial">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="sistema"><div class="project-card__visual visual-api"><i class="fa-solid fa-table-columns"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>Sistema Administrativo</h3><p>Sistema com dashboard, menu lateral, cadastro de clientes e serviços, status, tabela e formulário.</p><div class="tech-list"><span>CRUD</span><span>Dashboard</span><span>SaaS UI</span><span>Responsivo</span></div><div class="project-actions"><a href="projetos/admin-system.html">Ver projeto</a><a href="#" data-project-name="Sistema Administrativo">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="sistema"><div class="project-card__visual visual-proposal"><i class="fa-solid fa-file-signature"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>Propostas e Contratos</h3><p>Sistema com cadastro de clientes, propostas, funil, dashboard de valores e simulação de geração de contrato.</p><div class="tech-list"><span>Propostas</span><span>Contratos</span><span>Funil</span><span>JavaScript</span></div><div class="project-actions"><a href="projetos/proposals-contracts.html">Ver projeto</a><a href="#" data-project-name="Sistema de Propostas e Contratos">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="sistema"><div class="project-card__visual visual-crm"><i class="fa-solid fa-users-gear"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>CRM de Atendimento</h3><p>CRM com lista de clientes, histórico, status, próximo contato, funil, filtros, detalhes e formulário.</p><div class="tech-list"><span>CRM</span><span>Follow-up</span><span>Filtros</span><span>Funil</span></div><div class="project-actions"><a href="projetos/service-crm.html">Ver projeto</a><a href="#" data-project-name="CRM de Atendimento">Quero parecido</a></div></div></article>
-          <article class="project-card reveal" data-category="api"><div class="project-card__visual visual-api"><i class="fa-solid fa-code-branch"></i><span>Projeto demonstrativo</span></div><div class="project-card__body"><h3>API e Integrações</h3><p>Página técnica com endpoints, resposta JSON, status da API, logs, fluxo de integração e casos de uso.</p><div class="tech-list"><span>REST</span><span>JSON</span><span>Logs</span><span>Integrações</span></div><div class="project-actions"><a href="projetos/api-integrations.html">Ver projeto</a><a href="#" data-project-name="API e Integrações">Quero parecido</a></div></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--surface" id="experiencia">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow"><i class="fa-solid fa-location-dot"></i> Onde atuo e já atuei</span>
-          <h2>Empresas e funções que fazem parte da minha trajetória profissional.</h2>
-          <p>Trago esses nomes como histórico de vivência profissional. Os projetos do portfólio continuam demonstrativos, genéricos e sem vínculo com empresas reais.</p>
-        </div>
-        <div class="experience-grid">
-          <article class="experience-card reveal"><span>ago 2025 - atual</span><h3>Analista de Dados / Full Stack</h3><time>ACFS Consultores</time><ul><li>Soluções web e rotinas de dados, relatórios, dashboards e automações.</li><li>Implantação completa com domínio, DNS, hospedagem e publicação.</li></ul></article>
-          <article class="experience-card reveal"><span>jul 2024 - mar 2025</span><h3>Analista de Dados</h3><time>Açovisa</time><ul><li>SQL, Power BI, Python, Power Query (M), DAX e Data Factory.</li><li>Dashboards, relatórios e migração de tabelas em C# (.NET Systems), métodos e triggers.</li></ul></article>
-          <article class="experience-card reveal"><span>jul 2023 - jul 2024</span><h3>Programador Júnior</h3><time>WFLOW INVEST</time><ul><li>Automações com Python e Power Automate.</li><li>Apoio ao Power BI.</li></ul></article>
-          <article class="experience-card reveal"><span>mai 2023 - jul 2023</span><h3>Técnico de Suporte em TI</h3><time>Fortuna PABX em nuvem</time><ul><li>Integração com CRM.</li><li>Treinamento e suporte a clientes.</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="orcamento">
-      <div class="container quote-layout">
-        <div class="quote-copy reveal">
-          <span class="eyebrow"><i class="fa-brands fa-whatsapp"></i> Orçamento pelo WhatsApp</span>
-          <h2>Selecione o que você precisa e me chame com a mensagem pronta.</h2>
-          <p>Gosto de começar entendendo o problema real do negócio. Marque os serviços de interesse e o WhatsApp abre com uma mensagem organizada para facilitar a conversa.</p>
-        </div>
-        <form class="quote-card reveal" id="quoteForm">
-          <fieldset>
-            <legend>Quero contratar</legend>
-            <div class="selectable-grid">
-              <label><input type="checkbox" name="budgetService" value="Site institucional" /><span><i class="fa-solid fa-building"></i> Site institucional</span></label>
-              <label><input type="checkbox" name="budgetService" value="Landing page" /><span><i class="fa-solid fa-bullseye"></i> Landing page</span></label>
-              <label><input type="checkbox" name="budgetService" value="Sistema administrativo" /><span><i class="fa-solid fa-table-columns"></i> Sistema administrativo</span></label>
-              <label><input type="checkbox" name="budgetService" value="Dashboard" /><span><i class="fa-solid fa-chart-simple"></i> Dashboard</span></label>
-              <label><input type="checkbox" name="budgetService" value="Automação" /><span><i class="fa-solid fa-gears"></i> Automação</span></label>
-              <label><input type="checkbox" name="budgetService" value="API" /><span><i class="fa-solid fa-plug"></i> API</span></label>
-              <label><input type="checkbox" name="budgetService" value="Manutenção de sistema" /><span><i class="fa-solid fa-screwdriver-wrench"></i> Manutenção de sistema</span></label>
-              <label><input type="checkbox" name="budgetService" value="Outro" /><span><i class="fa-solid fa-plus"></i> Outro</span></label>
-            </div>
-          </fieldset>
-          <button class="btn btn--primary btn--lg" type="submit"><i class="fa-brands fa-whatsapp"></i> Solicitar orçamento</button>
-        </form>
-      </div>
-    </section>
-
-    <section class="section section--compact" id="contato">
-      <div class="container contact-panel reveal">
-        <div><span class="eyebrow"><i class="fa-solid fa-paper-plane"></i> Próximo passo</span><h2>Vamos conversar sobre uma solução simples, bonita e útil para o seu negócio?</h2><p>Posso ajudar com presença digital, sistemas internos, dashboards, automações, APIs e melhorias em projetos existentes.</p></div>
-        <a class="btn btn--primary btn--lg" href="#" data-whatsapp-message="Olá, vi seu portfólio e gostaria de conversar sobre um projeto."><i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp</a>
+      <div id="servicos">
+        <details class="quote" id="orcamento">
+          <summary>Solicitar orçamento</summary>
+          <form id="quoteForm">
+            <fieldset>
+              <legend>Selecione os serviços de interesse</legend>
+              <div class="service-options">
+                <label><input type="checkbox" name="budgetService" value="Site institucional" /> Site institucional</label>
+                <label><input type="checkbox" name="budgetService" value="Landing page" /> Landing page</label>
+                <label><input type="checkbox" name="budgetService" value="Sistema administrativo" /> Sistema administrativo</label>
+                <label><input type="checkbox" name="budgetService" value="Dashboard" /> Dashboard</label>
+                <label><input type="checkbox" name="budgetService" value="Automação" /> Automação</label>
+                <label><input type="checkbox" name="budgetService" value="API" /> API</label>
+                <label><input type="checkbox" name="budgetService" value="Manutenção de sistema" /> Manutenção de sistema</label>
+                <label><input type="checkbox" name="budgetService" value="Outro" /> Outro</label>
+              </div>
+            </fieldset>
+            <button class="button button-primary" type="submit">Enviar pelo WhatsApp <span aria-hidden="true">↗</span></button>
+          </form>
+        </details>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__grid">
-      <p>© 2026 Eduardo Rodrigues Ferreira. Portfólio freelancer de desenvolvimento web, dados e automação.</p>
-      <div class="footer-links">
-        <a href="Curriculo_Eduardo_Rodrigues.pdf" download>Currículo</a>
-        <a href="mailto:eduardorodriguesferreira1240@gmail.com">E-mail</a>
-        <a href="https://github.com/EduardoRodriguesFerreira" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/eduardo-rodrigues-03213b1b7" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
+  <footer class="container footer">
+    <p>Eduardo Rodrigues Ferreira</p>
+    <div class="footer-links">
+      <a href="Curriculo_Eduardo_Rodrigues.pdf" download>Currículo</a>
+      <a href="https://github.com/EduardoRodriguesFerreira" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/eduardo-rodrigues-03213b1b7" target="_blank" rel="noreferrer">LinkedIn</a>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

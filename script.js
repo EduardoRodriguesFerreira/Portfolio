@@ -103,8 +103,11 @@ function setupProjectFilters() {
   const projectCards = document.querySelectorAll(".project-card");
   filterButtons.forEach((button) => {
     button.addEventListener("click", () => {
-      filterButtons.forEach((item) => item.classList.remove("active"));
-      button.classList.add("active");
+      filterButtons.forEach((item) => {
+        const isSelected = item === button;
+        item.classList.toggle("active", isSelected);
+        item.setAttribute("aria-pressed", String(isSelected));
+      });
       const selectedFilter = button.dataset.filter;
       projectCards.forEach((card) => {
         const categories = card.dataset.category || "";
